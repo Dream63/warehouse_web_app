@@ -1,0 +1,30 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "test:db": "bash tests/scripts/create-test-db.sh",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-basic-auth": "^1.2.1",
+    "modules": "^0.4.0",
+    "pg": "^8.20.0",
+    "supertest": "^7.2.2",
+    "vitest": "^4.1.5"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^4.1.5"
+  }
+}

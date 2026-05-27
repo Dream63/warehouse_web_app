@@ -1,0 +1,52 @@
+{
+  "postTemplates": "/api/product_templates/",
+  "postWriteOff": "/api/writeoffs/",
+  "postItem": "/api/items/",
+  "postZone": "/api/zones/",
+  "postCategory": "/api/categories/",
+  "postIdentity": "/api/identities/",
+  "postItemBulk": "/api/items/bulk/",
+  "postZoneBulk": "/api/zones/bulk/",
+  "postCategoryBulk": "/api/categories/bulk/",
+  "postIdentityBulk": "/api/identities/bulk/",
+  "dispatchItems": "/api/dispatch/",
+
+  "findDispatch": "/api/dispatch/find/",
+
+  "putItemById": "/api/items/id/",
+  "putIdentityById": "/api/identities/id/",
+  "putWriteOffById": "/api/writeoffs/id/",
+  "putCategoryById": "/api/categories/id/",
+  "putZoneById": "/api/zones/id/",
+
+  "getProductIdentities": "/api/identities/",
+  "getInventoryItemsNames": "/api/items/names/",
+  "getCategoriesNames": "/api/categories/names/",
+  "getIdentitiesNames": "/api/identities/names/",
+
+  "getZones": "/api/zones/",
+  "getCategories": "/api/categories/",
+
+  "getInventoryZones": "/api/inventory/zones/",
+  "getInventoryItems": "/api/inventory/items/",
+  "getInventoryCategories": "/api/inventory/categories/",
+  "getInventoryIdenities": "/api/inventory/identities/",
+  "getInventoryWriteOffs": "/api/inventory/writeoffs/",
+  "getInventoryReorderList": "/api/inventory/reorder-list/",
+  "getInventoryLogs": "/api/inventory/logs/",
+
+  "deleteItemById": "/api/items/id/",
+  "deleteIdentityById": "/api/identities/id/",
+  "deleteWriteOffById": "/api/writeoffs/id/",
+  "deleteCategoryById": "/api/categories/id",
+  "deleteZoneById": "/api/zones/id",
+
+  "getWriteOffById": "/api/writeoffs/id/",
+  "getInventoryItemById": "/api/inventory/items/id/",
+  "getInventoryTemplateById": "/api/inventory/templates/id/",
+  "getInventory": "/api/inventory/",
+  "putInventoryTemplateById": "/api/inventory/templates/id/",
+  "getProductTemplates": "/api/product_templates/",
+  "getInventoryTemplates": "/api/inventory/templates/",
+  "deleteInventoryTemplateById": "/api/inventory/templates/id/"
+}
